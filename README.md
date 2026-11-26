@@ -1,6 +1,7 @@
 # Xexits Application
 
-A full-stack web application with user registration and login, and separate **admin** and **employee** areas. The frontend is built with React and Vite, and it talks to a backend API through REST endpoints.
+   A full-stack web application with user registration and login, and separate **admin** and **employee** areas. 
+   The frontend is built with React and Vite, and it talks to a backend API through REST endpoints.
 
 🔗 **Live Demo:** https://xexitsapplication.vercel.app/
 💻 **GitHub:** https://github.com/NalinaDevdasMeshram/Xexitsapplication
